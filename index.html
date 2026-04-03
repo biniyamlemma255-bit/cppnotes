@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C++ Programming Notes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <span class="icon">📘</span>
+                <h1>C++ Notes</h1>
+            </div>
+            <button id="theme-toggle" aria-label="Toggle Dark Mode">
+                <span class="sun-icon">☀️</span>
+                <span class="moon-icon">🌙</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- CHAPTER 1 -->
+        <section id="chapter-1">
+            <h1 class="chapter-title">📘 CHAPTER 1: INTRODUCTION (FOLLOWING MODULE ORDER)</h1>
+            
+            <div class="section">
+                <h2 class="section-title">🔹 What is Programming?</h2>
+                <p>Programming is a skill used by computer professionals.</p>
+                <p>It gives you the ability to:</p>
+                <ul class="note-list">
+                    <li>make the computer perform tasks</li>
+                    <li>control what the computer does</li>
+                </ul>
+                <div class="important-box">
+                    <p><strong>Important idea:</strong></p>
+                    <p>👉 A computer does nothing unless you instruct it.</p>
+                </div>
+                <p>So programming = giving instructions to the computer.</p>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 Why Do We Need to Learn Programming?</h2>
+                <p>Most people only:</p>
+                <ul class="note-list">
+                    <li>use applications (apps, games, websites)</li>
+                </ul>
+                <div class="highlight-box">
+                    <p><strong>But those applications are:</strong></p>
+                    <p>👉 created by programmers</p>
+                </div>
+                <p>So if you want to:</p>
+                <ul class="note-list">
+                    <li>build your own software</li>
+                    <li>create systems</li>
+                    <li>solve problems using computers</li>
+                </ul>
+                <p>You must learn programming.</p>
+                <div class="important-box">
+                    <p><strong>Also:</strong></p>
+                    <p>👉 Programming is the way we “talk” to the computer.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 What is a Programming Language?</h2>
+                <p>A programming language is:</p>
+                <p class="italic">A set of symbols and rules used to instruct computer hardware.</p>
+                <p><strong>Important points:</strong></p>
+                <ul class="note-list">
+                    <li>It is written (not spoken)</li>
+                    <li>It follows strict rules</li>
+                    <li>It tells the computer exactly what to do</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 Skills Required to Be a Programmer</h2>
+                <p>The module lists 3 major skills:</p>
+                
+                <h3 class="sub-title">1. Programming Language Skill</h3>
+                <p>You must know at least one language (like C++).</p>
+                <p>This allows you to:</p>
+                <ul class="note-list">
+                    <li>write instructions</li>
+                    <li>communicate with the machine</li>
+                </ul>
+
+                <h3 class="sub-title">2. Problem Solving Skill</h3>
+                <p>This is very important.</p>
+                <p>You must:</p>
+                <ul class="note-list">
+                    <li>understand the problem</li>
+                    <li>think logically</li>
+                    <li>find a correct solution</li>
+                </ul>
+
+                <h3 class="sub-title">3. Algorithm Development</h3>
+                <p>You must be able to:</p>
+                <ul class="note-list">
+                    <li>create step-by-step solutions</li>
+                </ul>
+                <div class="important-box">
+                    <p><strong>Important:</strong></p>
+                    <ul class="note-list">
+                        <li>Algorithm must be simple</li>
+                        <li>Must be understandable</li>
+                        <li>Must not depend on programming language</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 Syntax</h2>
+                <p>Every programming language has rules.</p>
+                <p>These rules are called:</p>
+                <p class="highlight-large">👉 Syntax</p>
+                <p>Syntax tells you:</p>
+                <ul class="note-list">
+                    <li>how to write code correctly</li>
+                </ul>
+                <div class="error-box">
+                    <p><strong>If syntax is wrong:</strong></p>
+                    <p>❌ program will not run</p>
+                </div>
+            </div>
+
+            <h1 class="chapter-title">📘 1.1 Generations of Programming Languages</h1>
+            <p>Languages are divided into:</p>
+            <p><strong>👉 5 generations</strong></p>
+            <p>Also grouped into:</p>
+            <ul class="note-list">
+                <li>Low level</li>
+                <li>High level</li>
+            </ul>
+
+            <div class="section">
+                <h2 class="section-title">🔹 Low-Level Languages</h2>
+                <ul class="note-list">
+                    <li>Machine dependent</li>
+                    <li>Hard to understand</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 High-Level Languages</h2>
+                <ul class="note-list">
+                    <li>Easy to read</li>
+                    <li>Machine independent</li>
+                </ul>
+                <p><strong>Examples:</strong></p>
+                <ul class="note-list">
+                    <li>COBOL</li>
+                    <li>BASIC</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 1.1.1 First Generation (Machine Language)</h2>
+                <ul class="note-list">
+                    <li>Uses 0 and 1</li>
+                    <li>No translator needed</li>
+                    <li>Very fast</li>
+                    <li>Very efficient</li>
+                </ul>
+                <div class="error-box">
+                    <p><strong>But:</strong></p>
+                    <ul class="note-list">
+                        <li>❌ Very difficult to write</li>
+                        <li>❌ Depends on machine</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 1.1.2 Second Generation (Assembly Language)</h2>
+                <ul class="note-list">
+                    <li>Uses symbols instead of binary</li>
+                    <li>Needs assembler</li>
+                </ul>
+                <p><strong>Problems:</strong></p>
+                <ul class="note-list">
+                    <li>Not portable</li>
+                    <li>Machine dependent</li>
+                </ul>
+                <p>Used for:</p>
+                <p><strong>👉 system software</strong></p>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 1.1.3 Third Generation (High-Level Languages)</h2>
+                <p><strong>Features:</strong></p>
+                <ul class="note-list">
+                    <li>English-like</li>
+                    <li>Easy to use</li>
+                </ul>
+                <p><strong>Example:</strong></p>
+                <p class="code-inline">👉 Z = A + B</p>
+                <div class="important-box">
+                    <p><strong>Important:</strong></p>
+                    <ul class="note-list">
+                        <li>Needs translation to machine language</li>
+                        <li>Uses reserved words</li>
+                        <li>Procedural</li>
+                    </ul>
+                </div>
+                <p><strong>👉 Programmer must say:</strong></p>
+                <ul class="note-list">
+                    <li>what to do</li>
+                    <li>how to do it</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 1.1.4 Fourth Generation (4GL)</h2>
+                <p><strong>Features:</strong></p>
+                <ul class="note-list">
+                    <li>Very simple syntax</li>
+                    <li>English-like</li>
+                </ul>
+                <div class="important-box">
+                    <p><strong>Important:</strong></p>
+                    <ul class="note-list">
+                        <li>Non-procedural</li>
+                    </ul>
+                </div>
+                <p><strong>Meaning:</strong></p>
+                <p>👉 You say WHAT you want, not HOW</p>
+                <p>Used for:</p>
+                <ul class="note-list">
+                    <li>databases</li>
+                    <li>reports</li>
+                </ul>
+                <p><strong>Examples:</strong></p>
+                <ul class="note-list">
+                    <li>SQL</li>
+                    <li>report generators</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 1.1.5 Fifth Generation (5GL)</h2>
+                <p>Used for:</p>
+                <ul class="note-list">
+                    <li>Artificial Intelligence (AI)</li>
+                    <li>expert systems</li>
+                </ul>
+                <p><strong>Features:</strong></p>
+                <ul class="note-list">
+                    <li>Human-like language</li>
+                </ul>
+                <p><strong>Example:</strong></p>
+                <p>👉 “get me John’s sales data”</p>
+                <p><strong>Needs:</strong></p>
+                <ul class="note-list">
+                    <li>powerful hardware</li>
+                </ul>
+            </div>
+
+            <h1 class="chapter-title">📘 1.2 Overview of Computers and Organization</h1>
+            <p>A computer has 6 logical units</p>
+
+            <div class="section">
+                <h2 class="section-title">🔹 Input Unit</h2>
+                <ul class="note-list">
+                    <li>Takes data from user</li>
+                    <li>Sends to system</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 Output Unit</h2>
+                <ul class="note-list">
+                    <li>Shows processed data</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 Memory Unit</h2>
+                <ul class="note-list">
+                    <li>Stores data temporarily</li>
+                    <li>Stores results before output</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 CPU (Central Processing Unit)</h2>
+                <ul class="note-list">
+                    <li>Controls everything</li>
+                    <li>Coordinates all parts</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 ALU (Arithmetic Logic Unit)</h2>
+                <p>Inside CPU</p>
+                <p><strong>Does:</strong></p>
+                <ul class="note-list">
+                    <li>calculations</li>
+                    <li>comparisons</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 Secondary Storage</h2>
+                <ul class="note-list">
+                    <li>Long-term storage</li>
+                    <li>Example: disk</li>
+                </ul>
+            </div>
+
+            <h1 class="chapter-title">📘 1.3 Evolution of Operating Systems</h1>
+            <div class="section">
+                <h2 class="section-title">🔹 Single User Batch Processing</h2>
+                <p>One program at a time</p>
+                <div class="error-box">
+                    <p><strong>Problem:</strong></p>
+                    <p>👉 wastes resources</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 Multiprogramming</h2>
+                <p>Many programs share system</p>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 Time Sharing</h2>
+                <p>Users share CPU time</p>
+                <div class="important-box">
+                    <p><strong>Important:</strong></p>
+                    <p>👉 CPU switches between users</p>
+                </div>
+            </div>
+
+            <h1 class="chapter-title">📘 1.4 Major Programming Paradigms</h1>
+            <div class="section">
+                <h2 class="section-title">🔹 1.4.1 Procedural Programming</h2>
+                <p><strong>Based on:</strong></p>
+                <p>👉 procedures/functions</p>
+                <p><strong>Advantages:</strong></p>
+                <ul class="note-list">
+                    <li>reusable code</li>
+                    <li>better control</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 1.4.2 Structured Programming</h2>
+                <p>Program divided into small parts (modules)</p>
+                <p><strong>Benefits:</strong></p>
+                <ul class="note-list">
+                    <li>easy testing</li>
+                    <li>easy development</li>
+                </ul>
+                <p class="italic">Also:</p>
+                <p>👉 reduces use of GOTO</p>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 1.4.3 Object-Oriented Programming</h2>
+                <p>Program made of objects</p>
+                <p><strong>Advantages:</strong></p>
+                <ul class="note-list">
+                    <li>flexible</li>
+                    <li>easy to maintain</li>
+                </ul>
+            </div>
+
+            <h1 class="chapter-title">📘 1.5 Problem Solving Process & Software Engineering</h1>
+            <div class="section">
+                <h2 class="section-title">🔹 1.5.1 Software Engineering</h2>
+                <p><strong>Definition:</strong></p>
+                <p class="italic">Creating and maintaining software using proper methods</p>
+                <p><strong>Software Development Life Cycle:</strong></p>
+                <ol class="step-list">
+                    <li>Investigation</li>
+                    <li>Analysis</li>
+                    <li>Design</li>
+                    <li>Implementation</li>
+                    <li>Testing</li>
+                    <li>Maintenance</li>
+                </ol>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 1.5.2 Problem Solving</h2>
+                <p><strong>Definition:</strong></p>
+                <p class="italic">Transforming a problem into a solution</p>
+                <p><strong>Problem Meaning:</strong></p>
+                <p>gap between current state and desired state</p>
+                <p><strong>Approaches:</strong></p>
+                <div class="approach">
+                    <p class="approach-title">🔸 Top-Down</p>
+                    <p>break big problem → small parts</p>
+                </div>
+                <div class="approach">
+                    <p class="approach-title">🔸 Bottom-Up</p>
+                    <p>build small parts → combine</p>
+                </div>
+            </div>
+
+            <h1 class="chapter-title">📘 1.6 Basic Program Development Tips</h1>
+            <p>A good program must be:</p>
+            <ul class="note-list check-list">
+                <li><strong>✔ Reliable</strong> - Works correctly always</li>
+                <li><strong>✔ Maintainable</strong> - Easy to modify</li>
+                <li><strong>✔ Portable</strong> - Works on different systems</li>
+                <li><strong>✔ Efficient</strong> - Uses less memory and time</li>
+            </ul>
+
+            <h1 class="chapter-title">📘 1.7 Algorithm Design & Flowchart</h1>
+            <div class="section">
+                <h2 class="section-title">🔹 Algorithm</h2>
+                <p><strong>Definition:</strong></p>
+                <p class="italic">Finite set of steps to solve a problem</p>
+                <p><strong>Properties:</strong></p>
+                <div class="tag-container">
+                    <span class="tag">precise</span>
+                    <span class="tag">simple</span>
+                    <span class="tag">correct</span>
+                    <span class="tag">efficient</span>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 1.7.1 Flowchart</h2>
+                <p>Flowchart = graphical representation of algorithm</p>
+                <p><strong>Symbols:</strong></p>
+                <ul class="note-list">
+                    <li>Terminal (start/end)</li>
+                    <li>Process</li>
+                    <li>Decision</li>
+                    <li>Input/Output</li>
+                    <li>Flow line</li>
+                    <li>Connectors</li>
+                </ul>
+            </div>
+
+            <h1 class="chapter-title">📘 1.8 Compilers and Interpreters</h1>
+            <p>Programs must be translated.</p>
+            <div class="section">
+                <h2 class="section-title">🔹 Compiler</h2>
+                <ul class="note-list">
+                    <li>Translates entire program</li>
+                    <li>Produces executable file</li>
+                </ul>
+                <p><strong>Examples:</strong></p>
+                <ul class="note-list">
+                    <li>C++</li>
+                    <li>Pascal</li>
+                </ul>
+            </div>
+            <div class="section">
+                <h2 class="section-title">🔹 Interpreter</h2>
+                <ul class="note-list">
+                    <li>Translates line by line</li>
+                    <li>Executes immediately</li>
+                </ul>
+                <p><strong>Examples:</strong></p>
+                <ul class="note-list">
+                    <li>QBASIC</li>
+                    <li>Lisp</li>
+                </ul>
+            </div>
+
+            <h1 class="chapter-title">📘 1.9 Mechanics of Creating a Program (C++)</h1>
+            <p><strong>Steps:</strong></p>
+            <div class="mechanics-step">
+                <h3>🔹 Edit</h3>
+                <p>Write program using editor</p>
+            </div>
+            <div class="mechanics-step">
+                <h3>🔹 Preprocess</h3>
+                <p>Handle directives (#include)</p>
+            </div>
+            <div class="mechanics-step">
+                <h3>🔹 Compile</h3>
+                <p>Convert to machine code</p>
+            </div>
+            <div class="mechanics-step">
+                <h3>🔹 Linking</h3>
+                <p>Combine libraries</p>
+            </div>
+            <div class="mechanics-step">
+                <h3>🔹 Loading</h3>
+                <p>Run program in memory</p>
+            </div>
+        </section>
+
+        <!-- CHAPTER 2 -->
+        <section id="chapter-2">
+            <h1 class="chapter-title">📘 CHAPTER 2: BASICS OF C++ (FULL + DEEP EXPLANATION)</h1>
+            
+            <div class="section">
+                <h2 class="section-title">🔹 2.1 Parts of a C++ Program</h2>
+                <p class="italic">Example from your module:</p>
+                <div class="code-block">
+                    <button class="copy-btn">Copy</button>
+                    <pre><code>#include&lt;iostream.h&gt;
+#include&lt;conio.h&gt;
+void main()
+{
+  cout&lt;&lt;"\n Hello World!";
+  getch();
+}</code></pre>
+                </div>
+
+                <div class="deep-box">
+                    <h3>🧠 Deep Understanding</h3>
+                    <div class="deep-item">
+                        <h4>🔸 #include</h4>
+                        <p class="italic">This is a preprocessor directive</p>
+                        <p>👉 It tells the compiler: “Bring external code into my program”</p>
+                        <p><strong>Example:</strong></p>
+                        <ul class="note-list">
+                            <li>iostream.h → for input/output</li>
+                            <li>conio.h → for functions like getch()</li>
+                        </ul>
+                    </div>
+                    <div class="deep-item">
+                        <h4>🔸 main()</h4>
+                        <p>Every C++ program must have main()</p>
+                        <p>Execution starts here</p>
+                        <p>👉 Think of it as the “entry point”</p>
+                    </div>
+                    <div class="deep-item">
+                        <h4>🔸 { } (Braces)</h4>
+                        <p>Define a block of code</p>
+                        <p>Everything inside = program body</p>
+                    </div>
+                    <div class="deep-item">
+                        <h4>🔸 Statements</h4>
+                        <p>Each instruction ends with ;</p>
+                        <p><strong>Example:</strong> cout&lt;&lt;"Hello";</p>
+                    </div>
+                    <div class="deep-item">
+                        <h4>🔸 cout</h4>
+                        <p>Used for output (printing)</p>
+                    </div>
+                    <div class="deep-item">
+                        <h4>🔸 getch()</h4>
+                        <p>Waits for a key press</p>
+                        <p>Keeps screen open</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 2.2 cout and cin</h2>
+                <h3 class="sub-title">🔸 cout (Output)</h3>
+                <p><strong>Syntax:</strong></p>
+                <p class="code-inline">cout &lt;&lt; value;</p>
+                <p>👉 Uses &lt;&lt; operator</p>
+                <p><strong>Can print:</strong></p>
+                <ul class="note-list">
+                    <li>text</li>
+                    <li>variables</li>
+                    <li>expressions</li>
+                </ul>
+
+                <h3 class="sub-title">🔸 cin (Input)</h3>
+                <p><strong>Syntax:</strong></p>
+                <p class="code-inline">cin &gt;&gt; variable;</p>
+                <p>👉 Takes input from user</p>
+                <div class="fire-box">
+                    <h4>🔥 Important Concept</h4>
+                    <p>You can chain:</p>
+                    <p class="code-inline">cin &gt;&gt; a &gt;&gt; b;</p>
+                    <p class="code-inline">cout &lt;&lt; a &lt;&lt; b;</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 2.3 Comments</h2>
+                <h3 class="sub-title">🔸 Single Line</h3>
+                <p class="code-inline comment">// this is a comment</p>
+                <h3 class="sub-title">🔸 Multi Line</h3>
+                <div class="code-block">
+                    <button class="copy-btn">Copy</button>
+                    <pre><code>/* this is
+multi line */</code></pre>
+                </div>
+                <div class="deep-box">
+                    <h3>🧠 Deep Idea</h3>
+                    <p>Comments are:</p>
+                    <ul class="note-list">
+                        <li>ignored by compiler</li>
+                        <li>used for explanation</li>
+                    </ul>
+                    <p>👉 Too many comments = bad</p>
+                    <p>👉 Too few comments = confusing</p>
+                    <p><strong>Balance is key.</strong></p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 2.4 Functions</h2>
+                <h3 class="sub-title">🔸 What is a Function?</h3>
+                <p>A function = block of code that performs a task</p>
+                <h3 class="sub-title">🔸 Structure</h3>
+                <ul class="note-list">
+                    <li>Header (name, return type, parameters)</li>
+                    <li>Body (actual code)</li>
+                </ul>
+                <h3 class="sub-title">🔸 Example Flow</h3>
+                <p>main() → calls function → function runs → returns back</p>
+                <div class="fire-box">
+                    <h4>🔥 Important Concepts</h4>
+                    <ul class="note-list">
+                        <li>Functions can return values</li>
+                        <li>Or return nothing (void)</li>
+                        <li>Use return to send value back</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 2.5 Variables and Constants</h2>
+                <h3 class="sub-title">🔸 Variable</h3>
+                <p>A variable is:</p>
+                <p><strong>👉 a memory location used to store data</strong></p>
+                <div class="fire-box">
+                    <h4>🔥 3 Components</h4>
+                    <ol>
+                        <li>Data Type</li>
+                        <li>Name</li>
+                        <li>Value</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 2.5.1 Data Types (VERY IMPORTANT)</h2>
+                <h3 class="sub-title">🔸 Types</h3>
+                <ul class="note-list">
+                    <li>Integer → whole numbers</li>
+                    <li>Float → decimal numbers</li>
+                    <li>Char → single character</li>
+                    <li>Bool → true/false</li>
+                </ul>
+                <div class="fire-box">
+                    <h4>🔥 Signed vs Unsigned (IMPORTANT)</h4>
+                    <p><strong>Signed:</strong> can store negative and positive</p>
+                    <p><strong>Unsigned:</strong> only positive, bigger positive range</p>
+                </div>
+                <div class="deep-box">
+                    <h3>🧠 Deep Idea</h3>
+                    <p>Memory is limited.</p>
+                    <p>So: Signed → uses bit for sign, Unsigned → uses all bits for value</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 Declaring Variables</h2>
+                <p class="code-inline">int age;</p>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 Initializing Variables</h2>
+                <p class="code-inline">int age = 20;</p>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 Scope (VERY IMPORTANT)</h2>
+                <h3 class="sub-title">🔸 Global Variable</h3>
+                <p>Accessible everywhere</p>
+                <h3 class="sub-title">🔸 Local Variable</h3>
+                <p>Only inside block {}</p>
+                <div class="fire-box">
+                    <h4>🔥 Key Idea</h4>
+                    <p>Scope = where variable can be used</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 Typedef (User Defined Type)</h2>
+                <p class="code-inline">typedef unsigned short int USHORT;</p>
+                <p>👉 Shortens complex types</p>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 Wrapping Around</h2>
+                <h3 class="sub-title">🔸 Signed Overflow</h3>
+                <p>Positive → becomes negative</p>
+                <h3 class="sub-title">🔸 Unsigned Overflow</h3>
+                <p>Max → goes back to 0</p>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 Characters</h2>
+                <p class="code-inline">char c = 'A';</p>
+                <p>Stored as ASCII value.</p>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 Escape Characters</h2>
+                <ul class="note-list">
+                    <li>\n → new line</li>
+                    <li>\t → tab</li>
+                    <li>\\ → backslash</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 Constants</h2>
+                <h3 class="sub-title">🔸 Literal Constant</h3>
+                <p class="code-inline">int x = 5;</p>
+                <h3 class="sub-title">🔸 Symbolic Constant</h3>
+                <p>Using: #define, const</p>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 Enum (VERY IMPORTANT)</h2>
+                <p class="code-inline">enum COLOR {RED, BLUE, GREEN};</p>
+                <p>👉 Assigns integer values automatically</p>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 Memory Concept</h2>
+                <p>Memory: made of bytes, each byte has address</p>
+                <p>👉 Program stores data in memory locations</p>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 Expressions and Statements</h2>
+                <h3 class="sub-title">🔸 Statement</h3>
+                <p>Instruction ending with ;</p>
+                <h3 class="sub-title">🔸 Expression</h3>
+                <p>Anything that produces a value</p>
+                <p>Example: 3 + 2</p>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 2.8 Operators (VERY IMPORTANT)</h2>
+                <p><strong>Types:</strong></p>
+                <ol class="note-list">
+                    <li>Assignment: x = 5;</li>
+                    <li>Arithmetic: + - * / %</li>
+                    <li>Relational: == != > < (Returns true or false)</li>
+                    <li>Logical: && || !</li>
+                    <li>Increment / Decrement: a++, ++a (prefix vs postfix difference)</li>
+                    <li>Conditional Operator: x = (a > b ? a : b);</li>
+                    <li>sizeof: sizeof(int)</li>
+                    <li>Type Casting: (int)3.14</li>
+                </ol>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">🔹 Operator Precedence</h2>
+                <p>Order matters.</p>
+                <p>Example: a = b + c * d;</p>
+                <p><strong>👉 multiplication first</strong></p>
+            </div>
+
+            <h1 class="chapter-title highlight-fire">🔥🔥 NOW MOST IMPORTANT PART (YOUR REQUEST)</h1>
+            
+            <h1 class="chapter-title">💡 PSEUDOCODE (DEEP EXPLANATION)</h1>
+            <div class="section">
+                <h2 class="section-title">🔹 What is Pseudocode?</h2>
+                <p>Pseudocode is:</p>
+                <p><strong>A way of writing program logic in simple English-like steps.</strong></p>
+                <div class="deep-box">
+                    <h3>🧠 Why Important?</h3>
+                    <ul class="note-list">
+                        <li>Helps before coding</li>
+                        <li>Easy to understand</li>
+                        <li>No syntax rules</li>
+                    </ul>
+                </div>
+                <div class="fire-box">
+                    <h4>🔥 Rules of Pseudocode</h4>
+                    <ul class="note-list">
+                        <li>Use simple English</li>
+                        <li>One step at a time</li>
+                        <li>Clear and logical</li>
+                        <li>No programming syntax</li>
+                    </ul>
+                </div>
+                <div class="fire-box">
+                    <h4>🔥 Example</h4>
+                    <p>Problem: check even or odd</p>
+                    <p><strong>Pseudocode:</strong></p>
+                    <div class="code-block">
+                        <pre><code>START
+INPUT number
+IF number % 2 == 0 THEN
+    PRINT "Even"
+ELSE
+    PRINT "Odd"
+END</code></pre>
+                    </div>
+                </div>
+                <div class="deep-box">
+                    <h3>🧠 Key Insight</h3>
+                    <p class="highlight-large">👉 Pseudocode = bridge between idea and code</p>
+                </div>
+            </div>
+
+            <h1 class="chapter-title">💡 FLOWCHART (VERY VERY IMPORTANT)</h1>
+            <div class="section">
+                <h2 class="section-title">🔹 What is Flowchart?</h2>
+                <p>A graphical representation of algorithm</p>
+                <div class="fire-box">
+                    <h4>🔥 Why Important?</h4>
+                    <ul class="note-list">
+                        <li>Easy to visualize logic</li>
+                        <li>Used in exams</li>
+                        <li>Helps debugging</li>
+                    </ul>
+                </div>
+                <h3 class="sub-title">🔹 Main Symbols</h3>
+                <div class="deep-item">
+                    <h4>🔸 Start/End (Terminal)</h4>
+                    <p>Oval shape</p>
+                </div>
+                <div class="deep-item">
+                    <h4>🔸 Process</h4>
+                    <p>Rectangle</p>
+                    <p>👉 calculation or step</p>
+                </div>
+                <div class="deep-item">
+                    <h4>🔸 Input/Output</h4>
+                    <p>Parallelogram</p>
+                    <p>👉 read or display</p>
+                </div>
+                <div class="deep-item">
+                    <h4>🔸 Decision</h4>
+                    <p>Diamond</p>
+                    <p>👉 yes/no condition</p>
+                </div>
+                <div class="deep-item">
+                    <h4>🔸 Flow Line</h4>
+                    <p>Arrow</p>
+                    <p>👉 direction</p>
+                </div>
+
+                <div class="fire-box">
+                    <h4>🔥 Example (Even or Odd)</h4>
+                    <p><strong>Flowchart Logic:</strong></p>
+                    <ul class="note-list">
+                        <li>Start</li>
+                        <li>Input number</li>
+                        <li>Check number % 2</li>
+                        <li>If yes → Even</li>
+                        <li>Else → Odd</li>
+                        <li>End</li>
+                    </ul>
+                </div>
+
+                <div class="deep-box">
+                    <h3>🧠 Deep Understanding</h3>
+                    <p>Flowchart is:</p>
+                    <ul class="note-list">
+                        <li>👉 Visual logic</li>
+                        <li>👉 Step-by-step thinking</li>
+                        <li>👉 No programming language needed</li>
+                    </ul>
+                </div>
+
+                <div class="fire-box">
+                    <h4>🔥 Pseudocode vs Flowchart</h4>
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>Pseudocode</th>
+                                <th>Flowchart</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Text</td>
+                                <td>Diagram</td>
+                            </tr>
+                            <tr>
+                                <td>Easy to write</td>
+                                <td>Easy to see</td>
+                            </tr>
+                            <tr>
+                                <td>Flexible</td>
+                                <td>Structured</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-nav">
+            <a href="#chapter-1">Chapter 1</a>
+            <a href="#chapter-2">Chapter 2</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
